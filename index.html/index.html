@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="UTF-8">
+<style>
+/* Internal stylesheet for targeted styles */
+.highlight {background-color: grey; /* grey color for first h2 heading */}
+
+.indent {text-indent: 20%;}
+
+.shape {
+  list-style-type: square;
+}
+
+.grid-container{
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows: repeat(2, 200px);
+   grid-template-areas: 
+    "item1 item2 item3"
+    "item4 item5 item3";
+    background-color: maroon;
+  gap: 10px;
+  margin: 40px ;
+}
+
+.grid-item{
+  display:grid;
+  place-items:center;
+  font-family:Papyrus, "Brush Script MT", Monaco, cursive;
+  font-size:1.5em;
+  background-color: grey;
+  color:maroon;
+  border:2px dashed grey;
+  padding:8px;
+  text-align:center;
+
+  
+}
+
+.item3 img {
+  max-width: 95%;
+  height: auto;
+  border-radius: 8px;
+  
+  }
+
+
+
+.item1 { grid-area: item1;
+}
+
+.item2 { grid-area: item2; }
+.item3 { grid-area: item3; }
+.item4 { grid-area: item4; }
+.item5 { grid-area: item5; }
+.item6 { grid-area: item6; }
+
+table {
+      
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #cbc5c5;
+  border:5px solid rgb(195, 72, 72); /*thick red border*/
+}
+
+th, td {
+  border: 2px solid #a45353;
+  padding: 10px;
+  text-align: left;
+}
+
+thead {
+  background-color: #d32f2f;
+  color: white;
+}
+
+tfoot {
+  background-color: #dfdbdb;
+  font-style: italic;
+}
+
+ol {
+  list-style-type:upper-roman;
+}
+
+ul {
+  list-style-type: square;
+}
+
+
+.navbar{
+  display: flex;
+  justify-content: center;
+  background-color: rgb(69, 66, 66);
+  padding: 1em;
+  margin:0;
+
+}
+.navbar li{
+  margin:0 1em;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.navbar a:hover{
+  background-color: rgb(252, 255, 255);
+
+}
+.navbar a{
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.3em;
+  color: rgb(251, 71, 71);
+}
+body{
+   background: linear-gradient(135deg,
+    #ce1141 0%,     /* Bulls red at the start */
+    #c05d5d 40%,    /* White mid-way */
+    #edeaea 100%    /* Black at the end */
+  
+  );
+}
+
+
+
+
+</style>
+
+
+
+
+<title>NBA</title>
+<link rel="stylesheet" href="stylemj.css" type="text/css">
+<link rel="stylesheet" href="image-style.css" type="text/css">
+
+  
+</head>
+<body>
+  <!-- Main content begins here / Internal CSS applied to headings, lists, and paragraphs -->
+  <nav>
+      <ul class="navbar">
+        <li><a href="">P R O J E C T S</a></li>
+        <li><a href="">G O A T</a></li>
+        <li><a href="">A B O U T</a></li>
+        <li><a href="">G A L L E R Y</a></li>
+      </ul>
+     </nav>
+     
+<h1>Is Michael Jordan the GOAT?</h1>
+<p class="indent">Everyone believes that Jordan was the greatest because of rings.
+   That helps his case and puts him ahead of many people, but as you see, there are other reasons 
+   why he is the greatest. However, the most notable accomplishment is winning and no one won titles
+    like Jordan. He was the best player on the floor at all times (something we couldn’t say for
+     LeBron in 2011, something we couldn't say for Magic or Kareem during various Lakers runs)
+      and was the reason his team won the NBA Finals 6 times in 6 tries. The first title was a
+       victory over the dominant team out West in the Showtime Lakers, who were on their way out 
+       in the era. Jordan posted record assist numbers in the Finals against the greatest point 
+       guard of all time Magic Johnson and led the team to a 5 game win for his first title.</p>
+<img src="images/animatedBall.jpg" style="width:200px;" class="float-right">
+<!-- highlight class for grey color -->
+<h2 class="highlight">Early Highschool years</h2>
+
+<p class="indent">Jordan tried out for his varsity basketball team during his sophomore 
+  year of high school. At the time, he was around 5' 10” tall and reportedly on the skinny side. 
+  The coach chose another sophomore (Jordan's close friend who measured 6' 7”) for the varsity spot
+   and placed Jordan on junior varsity instead. This was a heartbreaking rejection for Jordan. 
+   It was also a pivotal moment for him. He could quit basketball and focus on other sports, as
+    many young athletes do in similar situations. Or he could accept his spot on the JV team, work 
+    hard, and try again the following year. Fortunately for Jordan and the sport of basketball,
+     he decided not to quit. He was a star on the JV team that year and continued to hone his skills.
+      He would practice in the school gym before class in the morning, a testament to his strong work 
+      ethic. He was determined he wouldn't be cut from varsity a second time. The summer before his
+       junior year, Jordan had a growth spurt. He measured 6' 3” and made his varsity team. Jordan
+        scored 35 points in his first game and never looked back. He was named a McDonald's All-American.
+         He led his team to a first-place ranking his senior year, though they would lose the 
+         championship game. Still, Jordan's stats and skills were impressive enough to earn him an offer
+          to play as a Tar Heel at North Carolina.</p>
+
+          <img src="images/cropped.png" style="width:250px;" class="float-left">
+          <h2>Exceptional talent, exceptional career</h2>
+          <p class="indent">Michael Jordan's natural talent for basketball was clear from a young age,
+             although his career wasn't without its obstacles. Initially deemed too small to make his
+              high school team, Jordan's early setback only fueled his determination. After a significant
+               growth spurt, he quickly caught the attention of coaches and peers with his incredible
+                athleticism and agility. What set Jordan apart, however, was his unyielding drive to
+                 improve. He was never content with just being good—he wanted to be the best. Jordan 
+                 dedicated many hours to perfecting his shooting, refining his dribbling, and becoming a
+                  formidable defender. This blend of raw talent and unwavering commitment to skill 
+                  development transformed him into a player capable of dominating every aspect of the game.
+                  </p>
+
+                  <h2>Impact off the court</h2>
+                  <p class="indent">Michael Jordan's influence extended far past the basketball court
+                    , leaving a lasting mark on global culture. He was more than a player; he became a 
+                    cultural icon, helping to shape the modern image of basketball. Jordan's impact on 
+                    fashion, particularly through his partnership with Nike and the creation of the Air
+                     Jordan brand, revolutionized sports apparel. His signature shoes became a must-have
+                      item for athletes, fans, and fashion enthusiasts around the world. This influence 
+                      played a big role in elevating the NBA's popularity on a global scale, making 
+                      basketball a lifestyle rather than just a game. Beyond his cultural impact, Jordan 
+                      also made significant contributions to philanthropy. He used his platform to 
+                      support various charitable causes, including education and health initiatives.
+                       Through his donations and the work of the Jordan Brand, he has helped provide
+                        opportunities for underprivileged communities and inspired others to give back.
+                        </p>
+<img src="images/black.png" style="width:250px;" class="float-right">
+
+<h2>Jordan's Grip in the Finals</h2>
+<p>Michael Jordan played in 6 NBA Finals. He won all 6,
+   which means his Finals record is 6 wins and 0 losses.</p>
+
+   <p>Jordan also won the Finals MVP award every time he played in the Finals. 
+    That's 6 Finals MVPs total.</p><p>LeBron James has played in 10 NBA Finals. 
+      He won 4 times and lost 6 times, so his Finals record is 4 wins and 6 losses.</p>
+
+  
+<p>LeBron has won the Finals MVP award 4 times, showing he was the top player in those championship wins.</p>
+
+<h2>Influence on the Culture</h2>
+<p>Jordan transcended basketball in ways LeBron hasn't</p>
+<ul id="shape"><li><strong>Air Jordan Brand:</strong>
+ Still dominates global sneaker sales decades after his retirement.
+ </li><li><strong>Iconic Moments:</strong>
+His presence in pop culture, from <em>Space Jam</em> to NBA logo speculation, cements his legacy.
+</li><li><strong>Olympic Dream Team:</strong> Led the 1992 Dream Team, helping globalize 
+the NBA like never before.</li>
+<li><strong>Respect from Peers:</strong> Stars like Kobe Bryant and Kevin Durant modeled their 
+mentality after Jordan.</li><li>LeBron;s activism and social impact are strong, but Jordan's legacy
+   in shaping the game remains unmatched.</li></ul>
+<p>For the next generation of players, Jordan was the standard. James, Kobe Bryant and Allen Iverson
+   are among the long list of all-time greats who cite Jordan as their inspiration to play the game 
+   and play it the way they did. Without Jordan, it's hard to say many of the game's greats would
+    have reached the heights they would ultimately attain. It's a certain level of immeasurable
+     influence that Jordan will forever hold, and no other player comes close. When it comes to
+      things that can be measured, Jordan has a stake in the claim of being the greatest scorer
+       of all time. He won a league-record 10 scoring titles to add to a trophy case that also
+        features five MVP awards. The definition of a two-way ace, Jordan was feared on both ends
+         of the floor and continued to dominate well into his 30s, winning his final title at 35.</p>
+
+         <!-- Elfsight Timeline | Untitled Timeline -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-b799178c-45e3-4f6f-bfcd-b673eb3fa246" data-elfsight-app-lazy></div>
+         
+         <h2>Michael Jordan's Achievements</h2>
+         <ul class="shape">
+          <li>6x NBA Champion (1991-1993, 1996-1998)</li>
+          <li>6x NBA Finals MVP</li>
+          <li>5x NBA Most Valuable Player (MVP)</li>
+          <li>14 NBA All-Star</li>
+          <li>10x NBA Scoring Champion</li>
+          <li>10x All-NBA First Team</li>
+          <li>9x NBA All-defensive First Team</li>
+          <li>NBA Defensive Player of the Year (1988)</li>
+          <li>NBA Rookie of the year (1985)</li>
+          <li>2x Olympic Gold Medaliist (1984, 1992)</li>
+          <li>3xNBA All-Star Game MVP</li>
+          <li>2x Slam Dunk Contest Champion</li>
+          <li>Member of NBA 50th & 75th Anniversary Teams</li>
+          <li>Highest career points-per-game average in NBA history (30.1 PPG)</li>
+          <li>Inducted into the Basketball Hall of Fame (2009)</li>
+          <li>Scored 63 points in a playoff game vs. Boston (1986)</li>
+          <li>Hit the game-winning shot in the 1982 NCAA Championship</li>
+          <li>Recorded 28 career triple-doubles</li>
+          <li>Played 173 games with 40+ points</li>
+          <li>Revolutionized sneaker culture with the Air Jordan brand</li>
+          <li>Jersey #23 retired by both the Bulls and Miami Heat</li>
+          <li>Only 40-year-old to score 40+ points in an NBA game</li>
+          <li>Finished with 32,292 career points, 6,672 rebounds, and 5,633 assists</li>
+          </ul>
+          <p><a href="https://www.nba.com/stats/player/893/career" target="_blank">Michael Jordan’s stats</a></p>
+
+          
+          <h2>Michael Jordan Career Highlights</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Season</th>
+      <th>Major Achievement</th>
+      <th>Stat Highlight</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td rowspan="2">1984-1885</td>
+    <Td>NBA Rookie of the Year </Td>
+    <td> Avergaged 28.2 PPG</td>
+  </tr>
+  <tr>
+    <td>All Star Selection</td>
+    <td>Averaged 2.4 Steals a Game</td>
+    <tr>
+      <td>1990-1991</td>
+      <td>NBA CHmapions, MVP</td>
+      <td>31.5 Points per Game</td>
+    </tr>
+
+    <tr>
+      <td>1995-1996</td>
+      <td>
+        NBA Champion, Amazing 72-10 W/L Record
+      </td>
+      <td>30.4 Points Per Game</td>
+    </tr>
+    <tr>
+      <td colspan="2">Career Totals: 5× MVP, 14× All-Star
+      ,6× NBA Champion</td>
+     
+      <td>30.1 PPG over his Career.</td>
+     </tr>
+    </tbody>
+    <tfoot>
+    <tr>
+<td colspan="3">
+  Source:
+  <a href="https://www.thedailyjagran.com/us/sports/michael-jordan-net-worth-2025-endorsements-nba-career-career-stats-career-highlights-salary-all-you-need-to-know-10228486" target="_blank">
+    The Daily Jagran
+  </a>
+</td>
+    </tfoot>
+    </table>
+
+    <h2>Top Michael Jordan Moments</h2>
+<ol>
+  <li>1984 NBA Draft
+    <ul>
+      <li>Selected 3rd overall</li>
+      <li>Joined Chicago Bulls</li>
+      <li>Immediate impact</li>
+    </ul>
+  </li>
+  <li>First NBA Championship (1991)</li>
+  <li>1996 Season: 72–10 record</li>
+  <li>Final Shot in 1998 Finals</li>
+  <li>Hall of Fame Induction (2009)</li>
+</ol>
+
+<div class="grid-sec">
+  <h2>Jordan's Legacy in 6 Moments</h2>
+  <div class="grid-container">
+    <div class="grid-item item1">Air Jordan Brand</div>
+    <div class="grid-item item2">6x NBA Champion</div>
+    <div class="grid-item item3">Finals MVP x6
+      <img src="images/mjgoat.jpg" alt="Jordan Legacy" />
+    </div>
+    <div class="grid-item item4">Dream Team 1992</div>
+    <div class="grid-item item5">Global Icon</div>
+    <div class="grid-item item6">
+
+  </div>
+</section>
+         
+     
+
+
+  
+          </div>
+
+<!-- link to his stats -->
+<h2>The Greatest to do it</h2>
+<p>What separated Jordan from every other player wasnt just his desire to win.
+  It wasnt just his desire to be the best. What made Jordan the all-time greatest
+   player wasthe unquenchable fire and self-motivation that powered him from one incredible 
+   achievement to the next.The man absolutely refused to be held down for long.</p>
+   <h2>The Last Dance</h2>
+   <p>
+    In short, it has been 20 years since Jordan last stepped foot in an NBA game, 
+    yet he is still considered one of the greatest basketball players ever. 
+    His impact on the game of basketball challenged the status quo and changed athletic footwear,
+     skyrocketing sneakerhead culture, sports marketing and paid sponsorship deals for athletes. 
+     The Air Jordan 1 went from a counterculture shoe to a mainstream sneaker worldwide. Jordan’s
+      ubiquitous influence continues to thrive in the consumer market today. As his mother, Deloris,
+       put it in the new film Air, “A shoe is just a shoe until my son steps into it.”  
+   </P>
+   <p>Michael Jordan personified greatness on the court, and redefined superstar athlete off it.
+     His freshman season at UNC culminated with Jordan hitting the game-winning shot in the 1982
+      NCAA national title game. That shot put Michael on the map and a new era was born. Following 
+      his junior year, Jordan entered the NBA Draft and was selected third overall by the Chicago Bulls.
+       The young superstar began stockpiling NBA hardware. The court was his and the world soon followed.
+        His unmistakable style - the wagging tongue, the baggy shorts, the signature line of sneakers - 
+        helped make the 14-time All Star the most recognizable person on the planet. Still his resume 
+        lacked an NBA title. Then in 1991, the Jordan-led Bulls launched an all-out assault on the rest 
+        of the league winning three straight world championships. Michael won Olympic gold again in 1992
+         and then in 1993 abruptly retired from the Bulls to play minor league baseball. He returned to 
+         the NBA full-time in 1995 and the Bulls promptly won three consecutive titles. Jordan was named 
+         Finals MVP each time. In 2001, Jordan made a second improbable comeback and still averaged 20 
+         points per game and appeared in the 2002 and 2003 All Star Games.</p>
+
+  
+<img src="images/animatedBall.jpg" style="width:800px;" class="responsive-bottom">
+<section class="mjform">
+  <h2> Join the GOAT weekly newsletter</h2>
+  <form action="https://gophp.w3spaces.com/contactA.php" method="post">
+    <!-- Textbox -->
+
+     <label for="fullname">Fullname:</label>
+     <input type="text" id="fullname" name="name" required>
+      <!-- droplist -->
+       <fieldset>
+        <legend>Favorite Jordan Team</legend>
+        <input list="teams" name="team" id="team">
+         <datalist id="teams">
+        <option value="Chicago Bulls">
+           <option value="Washington-Wizards">
+             <option value="NC Tar Heels">
+             </datalist>
+            </fieldset>
+            <!-- RadioButtons -->
+    <p>Which era of MJ do you love most?</p>
+    <label><input type="radio" name="era" value="Early Bulls"> Early Bulls (1984-1990)</label>
+    <label><input type="radio" name="era" value="Championship Run"> Championship Run (1991-1998)</label>
+    <label><input type="radio" name="era" value="Wizards Comeback"> Wizards Comeback (2001-2003)</label>
+
+    <!-- New input type 1: color picker -->
+    <label for="colorway">Favorite Air Jordan Colorway:</label>
+    <input type="color" id="colorway" name="colorway">
+
+    <!-- New input type 2: date picker -->
+    <label for="fanSince">When did you become a fan?</label>
+    <input type="date" id="fanSince" name="fanSince">
+
+    <!-- Buttons -->
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</section>
+
+<footer style="text-align:center;">
+<p style="text-align:center;">
+  <a href="#">Home</a> |
+   <a href="#">About</a> |
+    <a href="#">Services</a> |
+     <a href="#">News</a> |
+      <a href="#">Privacy Policy</a> 
+      | <a href="#">Contact</a></p>
+<br><br><br>
+<p style="text-align:center;">Copyright © - All rights reserved</p>
+</footer>
+</body>
+</html>  
+
+
+
+
+
